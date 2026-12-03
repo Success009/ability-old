@@ -1,4 +1,4 @@
-# old-ability
+# ability-old
 
 Old, unmaintained project. No longer developed.
 
